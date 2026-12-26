@@ -1,18 +1,18 @@
 {
-  "tag_name": "v2.6.0",
-  "version": "2.6.0",
-  "name": "源勺 2.6.0 · 全面瘦身与成果打卡重做",
-  "html_url": "https://github.com/hanlaisheng/yuanshao/releases/tag/v2.6.0",
-  "published_at": "2026-12-22T15:31:52Z",
+  "tag_name": "v2.7.0",
+  "version": "2.7.0",
+  "name": "源勺 2.7.0 · 体验修复、短视频打卡与成果页改版",
+  "html_url": "https://github.com/hanlaisheng/yuanshao/releases/tag/v2.7.0",
+  "published_at": "2026-12-26T14:56:03Z",
   "assets": [
     {
-      "name": "yuanshao-2.6.0.apk",
-      "size": 74469338,
-      "browser_download_url": "https://github.com/hanlaisheng/yuanshao/releases/download/v2.6.0/yuanshao-2.6.0.apk",
-      "digest": "sha256:5813bf9000a71d480ec7264cc31ece45632f2f6ebb10f6c7c4ca36ac59443c63",
-      "sha256": "5813bf9000a71d480ec7264cc31ece45632f2f6ebb10f6c7c4ca36ac59443c63",
-      "updated_at": "2026-12-22T15:33:34Z"
+      "name": "yuanshao-2.7.0.apk",
+      "size": 74489818,
+      "browser_download_url": "https://github.com/hanlaisheng/yuanshao/releases/download/v2.7.0/yuanshao-2.7.0.apk",
+      "digest": "sha256:d41458b23bf28d8935ed8c4fa03ecc06fa82f953f36364cf8c2bbce3e4da04e1",
+      "sha256": "d41458b23bf28d8935ed8c4fa03ecc06fa82f953f36364cf8c2bbce3e4da04e1",
+      "updated_at": "2026-12-26T15:00:09Z"
     }
   ],
-  "synced_at": "2026-12-26T14:28:29Z"
+  "synced_at": "2026-12-26T15:00:53Z"
 }
